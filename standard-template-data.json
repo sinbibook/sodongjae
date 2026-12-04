@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.56.0",
-    "generatedAt": "2026-12-04T11:29:29.993524152Z",
+    "version": "1.57.0",
+    "generatedAt": "2026-12-04T11:32:17.256738843Z",
     "templateType": "full_banner_slider_flat",
     "propertyId": "01a1e37b-3b49-7a19-8ec7-0d8efda91bea",
     "homepageId": "01a21aea-cc08-73d8-8e35-d4b75e64fa13"
@@ -128,7 +128,7 @@
         "id": "01a1edca-cff1-7b42-a70a-6b6ec01bc170",
         "name": "스파",
         "description": "",
-        "usageGuide": "- 이용 객실: 포레스트, 오션뷰 객실\n- 이용 기간: 사계절\n- 이용 요금: 무료\n- 이용 시간: 제한없음\n- 스파 형태: 월풀\n- 수용 인원: 성인 2명\n- 온도 조절: 가능\n- 입욕제 사용: 불가\n※ 횟수 제한 없음",
+        "usageGuide": "- 이용 객실: 포레스트, 오션뷰 객실\n- 이용 기간: 사계절\n- 이용 요금: 30,000원, 횟수제한없음 (1박기준/현장결제)\n- 이용 시간: 제한없음\n- 스파 형태: 월풀\n- 수용 인원: 성인 2명\n- 온도 조절: 가능\n- 입욕제 사용: 불가",
         "displayOrder": 1,
         "images": [
           {
